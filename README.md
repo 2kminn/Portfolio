@@ -25,8 +25,6 @@ npm run lint
 - 기술 스택, 경험 및 자격: `data/home.ts`
 - 공개 프로젝트: `data/projects.ts`
 
-`/projects/mockup`은 가상의 서비스 '모아'로 구성한 상세 페이지 디자인 예시입니다.
-
 ## 주요 구성
 
 - React, TypeScript, Vinext 및 Tailwind CSS
