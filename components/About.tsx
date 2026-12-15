@@ -6,6 +6,7 @@ import { withBasePath } from "@/lib/base-path";
 const facts = [
   { key: "name", label: "이름", value: profile.name },
   { key: "education", label: "학력", value: profile.education },
+  { key: "major", label: "전공", value: profile.major },
   { key: "gpa", label: "학점", value: profile.gpa },
   { key: "birth", label: "생년월일", value: profile.birthDate },
   { key: "email", label: "이메일", value: profile.email, href: `mailto:${profile.email}` },

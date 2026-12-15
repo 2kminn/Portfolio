@@ -5,6 +5,7 @@ export const profile = {
   githubUrl: "https://github.com/2kminn",
   birthDate: "2002.03.24",
   education: "경성대학교 · 2027년 2월 졸업 예정",
+  major: "컴퓨터공학",
   gpa: "4.04 / 4.5",
   photoUrl: "/profile.jpg",
 } as const;
