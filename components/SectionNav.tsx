@@ -7,7 +7,7 @@ const sections = [
   { id: "skills", label: "기술" },
   { id: "projects", label: "프로젝트" },
   { id: "experience", label: "경험" },
-  { id: "certifications", label: "자격" },
+  { id: "certifications", label: "자격·어학" },
 ] as const;
 
 export default function SectionNav() {

@@ -9,7 +9,7 @@ const sections = [
   { id: "projects", label: "프로젝트", icon: FolderOpen },
   { id: "experience", label: "경험", icon: BriefcaseBusiness },
   { id: "skills", label: "기술", icon: Code2 },
-  { id: "certifications", label: "자격", icon: Award },
+  { id: "certifications", label: "자격·어학", icon: Award },
 ] as const;
 
 type Props = { name: string; handle: string; githubUrl: string };

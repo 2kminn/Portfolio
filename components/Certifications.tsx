@@ -5,7 +5,7 @@ export default function Certifications() {
   return (
     <section id="certifications" aria-labelledby="certifications-title" className="cli-section">
       <div className="cli-container">
-        <SectionHeading id="certifications-title" title="자격" command="ls ./certifications" />
+        <SectionHeading id="certifications-title" title="자격·어학" command="ls ./certifications" />
         <ul className="cli-cert-list">
           {certifications.map(certificate => <li key={certificate.name}>
             <span className="cli-cert-icon" aria-hidden="true">▣</span>

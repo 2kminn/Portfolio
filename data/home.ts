@@ -23,8 +23,8 @@ export const experiences: Experience[] = [
     date: "2026.09 — 2026.12 예정",
     category: "인턴 · 진행 중",
     company: "토탈소프트뱅크",
-    roles: ["소프트웨어 테스트 및 오류 분석", "기능 개선 및 PoC 개발"],
-    description: "선박 탑재용 로딩컴퓨터 기능을 테스트하고 오류를 분석·보고했습니다. 탱크 배치 자동화 방안을 설계·제안하고 PoC를 구현했습니다.",
+    roles: ["C# WinForms 기능 개발", "데이터 처리 및 오류 개선", "자동화 PoC 및 기능 테스트"],
+    description: "C# WinForms 기반 선박 도면 정의 프로그램에서 20ft/40ft 컨테이너 분할과 속성창 연동 기능을 설계·구현했습니다. 기존 소스코드와 JSON 저장·불러오기 구조를 분석하고 디버깅으로 데이터 유실 오류의 원인을 파악·개선했습니다. 데이터 기반 탱크 배치 자동화 방안을 설계하고 PoC를 개발했으며, 선박 탑재용 로딩컴퓨터의 기능 테스트와 오류 분석·보고를 수행했습니다.",
   },
   {
     date: "2026.07",
@@ -52,11 +52,12 @@ export const experiences: Experience[] = [
     category: "연구보조 근로",
     company: "국립식량과학원",
     roles: ["데이터 분석 및 시각화", "연구 샘플 채집 및 분석"],
-    description: "연구용 샘플 데이터를 수집하고 분석 장비를 활용해 측정·분석했습니다. 결과 데이터의 정합성을 검증하고 Excel로 정리·시각화했습니다. 고용 형태는 일반근로자였습니다.",
+    description: "연구용 샘플 데이터를 수집하고 분석 장비를 활용해 측정·분석했습니다. 결과 데이터의 정합성을 검증하고 Excel로 정리·시각화했습니다.",
   },
 ];
 
 export const certifications: Certification[] = [
+  { name: "OPIc · IM1", date: "2026.11.15", issuer: "영어 말하기 평가", detail: "시험일 기준" },
   { name: "네트워크관리사 2급", date: "2026.09.22", issuer: "한국정보통신자격협회", detail: "유효기간 2031.09.21까지" },
   { name: "정보처리기사", date: "2026.09.11", issuer: "한국산업인력공단" },
   { name: "ADsP · 데이터분석 준전문가", date: "2026.06.05", issuer: "한국데이터산업진흥원", detail: "유효기간 영구" },
@@ -66,9 +67,9 @@ export const certifications: Certification[] = [
 ];
 
 export const skillGroups: SkillGroup[] = [
-  { name: "Language", skills: ["Java", "TypeScript", "JavaScript"] },
+  { name: "Language", skills: ["Java", "C#", "TypeScript", "JavaScript"] },
   { name: "Backend", skills: ["Spring Boot", "FastAPI", "REST API", "JWT Authentication"] },
-  { name: "Frontend & Mobile", skills: ["React", "React Native", "Expo", "Vite", "Tailwind CSS", "PWA", "Android WebView"] },
+  { name: "Frontend & Mobile", skills: ["React", "React Native", "Expo", "Vite", "PWA", "Android WebView"] },
   { name: "Database", skills: ["MySQL", "SQLite"] },
   { name: "Infrastructure & Deployment", skills: ["Vercel", "Git", "GitHub"] },
   { name: "AI & Computer Vision", skills: ["MediaPipe", "OpenCV"] },
