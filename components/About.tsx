@@ -18,32 +18,27 @@ export default function About() {
     <section id="about" aria-labelledby="about-title" className="cli-section">
       <div className="cli-container">
         <SectionHeading id="about-title" title="소개" command="cat about.md" />
-        <div className="cli-about-grid">
-          <div className="cli-lead-block">
-            <p className="cli-lead">사용자의 화면부터 서버의 구조까지, 서비스가 완성되는 과정을 폭넓게 이해하는 개발자입니다.</p>
-          </div>
-          <div className="cli-about-side">
-            <figure className="cli-portrait">
-              <div className="cli-portrait-frame">
-                {profile.photoUrl ? (
-                  <Image src={withBasePath(profile.photoUrl)} alt={`${profile.name} 프로필 사진`} fill sizes="(max-width: 640px) 75vw, 260px" className="cli-portrait-image" />
-                ) : (
-                  <div className="cli-portrait-placeholder" aria-label="프로필 사진 자리">
-                    <span className="cli-portrait-cross" aria-hidden="true">+</span>
-                    <span className="cli-portrait-initial" aria-hidden="true">KM</span>
-                    <span className="cli-portrait-status">사진 준비 중</span>
-                  </div>
-                )}
-              </div>
-              <figcaption>profile.jpg <span>01 / identity</span></figcaption>
-            </figure>
-            <dl className="cli-facts">
-              {facts.map(({ key, label, value, href }) => <div className="cli-fact" key={key}>
-                <dt>{label}</dt>
-                <dd>{href ? <a href={href} target={key === "github" ? "_blank" : undefined} rel={key === "github" ? "noopener noreferrer" : undefined}>{value}</a> : value}</dd>
-              </div>)}
-            </dl>
-          </div>
+        <div className="cli-about-side">
+          <figure className="cli-portrait">
+            <div className="cli-portrait-frame">
+              {profile.photoUrl ? (
+                <Image src={withBasePath(profile.photoUrl)} alt={`${profile.name} 프로필 사진`} fill sizes="(max-width: 560px) min(75vw, 240px), min(34vw, 240px)" className="cli-portrait-image" />
+              ) : (
+                <div className="cli-portrait-placeholder" aria-label="프로필 사진 자리">
+                  <span className="cli-portrait-cross" aria-hidden="true">+</span>
+                  <span className="cli-portrait-initial" aria-hidden="true">KM</span>
+                  <span className="cli-portrait-status">사진 준비 중</span>
+                </div>
+              )}
+            </div>
+            <figcaption>profile.jpg <span>01 / identity</span></figcaption>
+          </figure>
+          <dl className="cli-facts">
+            {facts.map(({ key, label, value, href }) => <div className="cli-fact" key={key}>
+              <dt>{label}</dt>
+              <dd>{href ? <a href={href} target={key === "github" ? "_blank" : undefined} rel={key === "github" ? "noopener noreferrer" : undefined}>{value}</a> : value}</dd>
+            </div>)}
+          </dl>
         </div>
       </div>
     </section>
