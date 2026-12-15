@@ -20,7 +20,6 @@ export default function About() {
         <div className="cli-about-grid">
           <div className="cli-lead-block">
             <p className="cli-lead">사용자의 화면부터 서버의 구조까지, 서비스가 완성되는 과정을 폭넓게 이해하는 개발자입니다.</p>
-            <p className="cli-body">프론트엔드와 백엔드를 함께 살피며 더 나은 경험을 만드는 데 관심이 있습니다.</p>
           </div>
           <div className="cli-about-side">
             <figure className="cli-portrait">
